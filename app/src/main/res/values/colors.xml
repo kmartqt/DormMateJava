@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base Colors -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="CardWhite">#FFFFFF</color>
+    
+    <!-- Theme Colors -->
+    <color name="CozyBeige">#FAF6F0</color> <!-- Lightened for less glare -->
+    <color name="SoftPeach">#FFE0B2</color> <!-- Warmer peach -->
+    <color name="MutedBlue">#AEC6CF</color>
+    <color name="WarmBrown">#8B4513</color>
+    <color name="MutedBrown">#BCAAA4</color> <!-- For secondary text -->
+    
+    <!-- Semantic Colors -->
+    <color name="ErrorRed">#D32F2F</color>
+    <color name="SuccessGreen">#2E7D32</color>
+    
+    <!-- Grays -->
+    <color name="Gray">#808080</color>
+    <color name="LightGray">#D3D3D3</color>
+    <color name="DarkGray">#424242</color>
+</resources>

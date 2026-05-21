@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "376218348442",
+    "project_id": "dormmatejava",
+    "storage_bucket": "dormmatejava.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:376218348442:android:dbf4d717f630d7d8ec2823",
+        "android_client_info": {
+          "package_name": "ph.edu.cnsc.dormmatejava"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAFPEvZ85qJgbjT-WMqeoAqUS8CmALbfyQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
